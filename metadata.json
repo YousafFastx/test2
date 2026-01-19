@@ -1,0 +1,5 @@
+{
+  "name": "Fastx Image Prompt Generator",
+  "description": "An advanced visual analysis tool that provides deep explanations of images and reverse-engineers detailed generative prompts.",
+  "requestFramePermissions": []
+}
